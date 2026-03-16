@@ -1,0 +1,2 @@
+# Kopdes
+Koperaeasi kartar
